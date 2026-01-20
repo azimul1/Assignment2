@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TechWave Podcast</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#8B5CF6',
+            accent: '#EC4899',
+            card: '#2A0E4D'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gradient-to-b from-[#0B0418] via-[#14062A] to-[#0B0418] text-white">
+
+<!-- ================= NAVBAR ================= -->
+<header class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
+  <h1 class="text-2xl font-bold text-pink-500">TechWave</h1>
+
+  <nav class="hidden md:flex space-x-8 text-sm text-gray-300">
+    <a href="#" class="hover:text-white">About</a>
+    <a href="#" class="hover:text-white">Episodes</a>
+    <a href="#" class="hover:text-white">Host</a>
+  </nav>
+
+  <button class="bg-gradient-to-r from-pink-500 to-purple-600 px-5 py-2 rounded-full text-sm font-semibold">
+    Subscribe
+  </button>
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="max-w-7xl mx-auto px-6 text-center mt-16">
+
+  <div class="relative inline-flex items-center justify-center mb-8">
+    <div class="w-32 h-32 rounded-full bg-gradient-to-tr from-pink-500 to-purple-600 flex items-center justify-center shadow-xl">
+      <svg class="w-14 h-14 text-white" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M12 14a3 3 0 003-3V5a3 3 0 00-6 0v6a3 3 0 003 3zm5-3a5 5 0 01-10 0H5a7 7 0 0014 0h-2zM11 18h2v3h-2z"/>
+      </svg>
+    </div>
+    <span class="absolute -top-2 -right-2 bg-green-400 text-xs text-black px-2 py-0.5 rounded-full">NEW</span>
+  </div>
+
+  <h2 class="text-4xl md:text-5xl font-extrabold mb-4">TechWave</h2>
+  <p class="text-gray-400 max-w-xl mx-auto mb-8">
+    Your daily dose of tech insights, productivity hacks, and personal growth
+  </p>
+
+  <div class="flex justify-center gap-4 flex-wrap">
+    <button class="bg-green-500 text-black px-6 py-3 rounded-full font-semibold">
+      Listen on Spotify
+    </button>
+    <button class="bg-purple-600 px-6 py-3 rounded-full font-semibold">
+      Subscribe
+    </button>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="max-w-5xl mx-auto px-6 text-center mt-24">
+  <h3 class="text-3xl font-bold mb-6">About The Podcast</h3>
+  <p class="text-gray-400 leading-relaxed">
+    TechWave is your go-to podcast for staying ahead in the fast-paced world of technology.
+    We break down complex topics into digestible insights, explore productivity strategies,
+    and share real stories from industry leaders.
+  </p>
+</section>
+
+<!-- ================= STATS ================= -->
+<section class="max-w-6xl mx-auto px-6 mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+  <div>
+    <h4 class="text-3xl font-bold text-green-400">150K+</h4>
+    <p class="text-gray-400 text-sm mt-2">Monthly Listeners</p>
+  </div>
+  <div>
+    <h4 class="text-3xl font-bold text-green-400">200+</h4>
+    <p class="text-gray-400 text-sm mt-2">Episodes Published</p>
+  </div>
+  <div>
+    <h4 class="text-3xl font-bold text-green-400">4.9★</h4>
+    <p class="text-gray-400 text-sm mt-2">Average Rating</p>
+  </div>
+  <div>
+    <h4 class="text-3xl font-bold text-green-400">50+</h4>
+    <p class="text-gray-400 text-sm mt-2">Industry Experts</p>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE TECHWAVE ================= -->
+<section class="max-w-7xl mx-auto px-6 py-24">
+
+  <h2 class="text-center text-3xl md:text-4xl font-extrabold mb-16">
+    Why Choose TechWave
+  </h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+    <div class="bg-card rounded-2xl p-8 shadow-lg lg:row-span-2">
+      <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-pink-500 to-purple-600 flex items-center justify-center mb-6">
+        🎧
+      </div>
+      <h3 class="text-xl font-semibold mb-4">Premium Audio Quality</h3>
+      <p class="text-gray-300 text-sm leading-relaxed">
+        Experience crystal-clear sound with professional-grade recording
+        and expert audio engineering.
+      </p>
+    </div>
+
+    <div class="bg-card rounded-2xl p-6 shadow-lg">
+      <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-pink-500 to-purple-600 flex items-center justify-center mb-4">
+        📱
+      </div>
+      <h3 class="font-semibold mb-2">Mobile Friendly</h3>
+      <p class="text-gray-300 text-sm">
+        Seamless mobile listening and offline downloads.
+      </p>
+    </div>
+
+    <div class="bg-card rounded-2xl p-6 shadow-lg">
+      <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-pink-500 to-purple-600 flex items-center justify-center mb-4">
+        🌍
+      </div>
+      <h3 class="font-semibold mb-2">Global Community</h3>
+      <p class="text-gray-300 text-sm">
+        Connect with tech enthusiasts worldwide.
+      </p>
+    </div>
+
+    <div class="bg-card rounded-2xl p-8 shadow-lg md:col-span-2">
+      <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-pink-500 to-purple-600 flex items-center justify-center mb-6">
+        ⚡
+      </div>
+      <h3 class="text-xl font-semibold mb-4">Exclusive Interviews</h3>
+      <p class="text-gray-300 text-sm leading-relaxed">
+        Industry leaders, startup founders, and tech visionaries.
+      </p>
+    </div>
+
+    <div class="bg-card rounded-2xl p-6 shadow-lg">
+      <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-pink-500 to-purple-600 flex items-center justify-center mb-4">
+        📖
+      </div>
+      <h3 class="font-semibold mb-2">Rich Resources</h3>
+      <p class="text-gray-300 text-sm">
+        Show notes, transcripts, and learning materials.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-center text-gray-500 text-sm py-10">
+ 
+</footer>
+<!-- ================= FEATURED EPISODES ================= -->
+<section class="max-w-7xl mx-auto px-6 py-24">
+
+  <h2 class="text-center text-3xl md:text-4xl font-extrabold mb-16">
+    Featured Episodes
+  </h2>
+
+  <!-- Cards Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- Episode Card -->
+    <div class="bg-[#2A0E4D] rounded-2xl overflow-hidden shadow-lg">
+      <div class="relative">
+        <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e"
+             alt="AI Podcast"
+             class="w-full h-48 object-cover">
+        <div class="absolute inset-0 flex items-center justify-center">
+          <div class="w-14 h-14 rounded-full bg-pink-500 flex items-center justify-center">
+            ▶
+          </div>
+        </div>
+      </div>
+
+      <div class="p-6">
+        <h3 class="font-semibold text-lg mb-2">
+          The Future of AI in Everyday Life
+        </h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Exploring how artificial intelligence is transforming our daily routines.
+        </p>
+        <span class="text-green-400 text-sm font-medium">⏱ 42 min</span>
+      </div>
+    </div>
+
+    <!-- Episode Card -->
+    <div class="bg-[#2A0E4D] rounded-2xl overflow-hidden shadow-lg">
+      <div class="relative">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+             alt="Habits Podcast"
+             class="w-full h-48 object-cover">
+        <div class="absolute inset-0 flex items-center justify-center">
+          <div class="w-14 h-14 rounded-full bg-pink-500 flex items-center justify-center">
+            ▶
+          </div>
+        </div>
+      </div>
+
+      <div class="p-6">
+        <h3 class="font-semibold text-lg mb-2">
+          Building Better Habits for Remote Work
+        </h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Practical strategies for staying productive in a remote environment.
+        </p>
+        <span class="text-green-400 text-sm font-medium">⏱ 35 min</span>
+      </div>
+    </div>
+
+    <!-- Episode Card -->
+    <div class="bg-[#2A0E4D] rounded-2xl overflow-hidden shadow-lg">
+      <div class="relative">
+        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df"
+             alt="Career Podcast"
+             class="w-full h-48 object-cover">
+        <div class="absolute inset-0 flex items-center justify-center">
+          <div class="w-14 h-14 rounded-full bg-pink-500 flex items-center justify-center">
+            ▶
+          </div>
+        </div>
+      </div>
+
+      <div class="p-6">
+        <h3 class="font-semibold text-lg mb-2">
+          Career Growth in Tech: A Roadmap
+        </h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Expert advice on navigating your tech career from junior to senior roles.
+        </p>
+        <span class="text-green-400 text-sm font-medium">⏱ 51 min</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+ <title>Meet The Host</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-[#1b0b2e] to-[#12061f] min-h-screen flex items-center justify-center px-4">
+
+  <section class="w-full max-w-4xl">
+    <!-- Title -->
+    <h2 class="text-center text-white text-3xl md:text-4xl font-semibold mb-8">
+      Meet The Host
+    </h2>
+
+    <!-- Card -->
+    <div class="bg-gradient-to-r from-[#3a1b6a] to-[#2a124f] rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center gap-6 shadow-lg">
+
+      <!-- Avatar -->
+      <div class="shrink-0">
+        <img
+          src="https://images.unsplash.com/photo-1603415526960-f7e0328f7d35"
+          alt="Host"
+          class="w-24 h-24 md:w-28 md:h-28 rounded-full object-cover border-4 border-purple-500"
+        />
+      </div>
+
+      <!-- Content -->
+      <div class="text-center md:text-left flex-1">
+        <h3 class="text-white text-xl md:text-2xl font-semibold">
+          Alex Kumar
+        </h3>
+
+        <p class="text-purple-200 text-sm md:text-base mt-2 leading-relaxed">
+          Tech entrepreneur, productivity expert, and lifelong learner.
+          Alex has been in the tech industry for over 10 years, working with startups
+          and Fortune 500 companies. Through TechWave, Alex shares insights from
+          industry leaders and practical advice for anyone looking to grow in tech.
+        </p>
+
+        <!-- Social Icons -->
+        <div class="flex justify-center md:justify-start gap-4 mt-4">
+          <a href="#" class="w-9 h-9 flex items-center justify-center rounded-full bg-purple-700 hover:bg-purple-600 transition">
+            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M22.23 5.924c-.793.352-1.644.59-2.538.697a4.482 4.482 0 001.964-2.476 8.94 8.94 0 01-2.828 1.082 4.466 4.466 0 00-7.603 4.073A12.675 12.675 0 013.16 4.9a4.466 4.466 0 001.382 5.957 4.432 4.432 0 01-2.022-.559v.056a4.468 4.468 0 003.58 4.377 4.48 4.48 0 01-2.016.076 4.47 4.47 0 004.172 3.102A8.957 8.957 0 012 19.54a12.63 12.63 0 006.84 2.006c8.208 0 12.7-6.803 12.7-12.7 0-.193-.004-.387-.013-.58a9.07 9.07 0 002.23-2.34z"/>
+            </svg>
+          </a>
+
+          <a href="#" class="w-9 h-9 flex items-center justify-center rounded-full bg-purple-700 hover:bg-purple-600 transition">
+            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-8 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.784 1.764-1.75 1.764zm13.5 11.268h-3v-5.604c0-1.337-.026-3.058-1.864-3.058-1.864 0-2.15 1.454-2.15 2.957v5.705h-3v-10h2.88v1.367h.04c.401-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2.001 3.6 4.602v5.591z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <title>TechWave</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black">
+
+  <!-- Footer / Podcast Section -->
+  <section class="relative overflow-hidden bg-gradient-to-r from-[#1a0b2e] via-[#2b1055] to-[#1a0b2e]">
+    
+    <!-- Wave Decoration -->
+    <div class="absolute inset-0 opacity-20">
+      <img
+        src="https://www.transparenttextures.com/patterns/asfalt-light.png"
+        class="w-full h-full object-cover"
+        alt=""
+      />
+    </div>
+
+    <div class="relative max-w-6xl mx-auto px-6 py-20 text-center text-white">
+
+      <!-- Logo / Title -->
+      <h1 class="text-4xl md:text-5xl font-bold tracking-wide">
+        Tech<span class="text-pink-500">Wave</span>
+      </h1>
+
+      <!-- Platforms -->
+      <div class="flex justify-center gap-6 mt-6 text-sm md:text-base text-gray-300">
+        <span class="flex items-center gap-2">
+          🎧 Spotify
+        </span>
+        <span class="flex items-center gap-2">
+          🍎 Apple Podcasts
+        </span>
+        <span class="flex items-center gap-2">
+          ▶️ YouTube
+        </span>
+        <span class="flex items-center gap-2">
+          🐦 Twitter
+        </span>
+      </div>
+
+      <!-- Divider -->
+      <div class="w-24 h-1 bg-pink-500 mx-auto my-8 rounded-full"></div>
+
+      <!-- Copyright -->
+      <p class="text-xs md:text-sm text-gray-400">
+        
+      </p>
+    </div>
+  </section>
+
+</body>
+</html>
